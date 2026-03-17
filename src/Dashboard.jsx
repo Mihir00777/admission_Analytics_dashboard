@@ -50,7 +50,7 @@ const CHART_DEFAULTS = {
   },
 };
 
-export default function AdmissionDashboard() {
+export default function Dashboard() {
   const theme = useTheme();
   const isMobile = useMediaQuery(theme.breakpoints.down("sm"));
 

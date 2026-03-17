@@ -55,7 +55,6 @@ export async function fetchAdmiAnalytics() {
         totalApplicantsData,
         verifiedApplicantsData,
         rejectedApplicantsData,
-        pendingApplicants: totalApplicantsData - verifiedApplicantsData - rejectedApplicantsData,
       },
       programData,
       trendData: generateTrendData(),
